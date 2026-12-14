@@ -4,13 +4,238 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <title>Desarrollo Web | Alan Yumbo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #173b63;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #102b48;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #8fc8ff;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section, article, aside {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173b63;
+        }
+
+        img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .redes a {
+            color: #173b63;
+            margin-right: 15px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        aside {
+            background-color: #e4edf7;
+        }
+
+        footer {
+            background-color: #173b63;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Desarrollo Web</h1>
-    <h2>Creación de páginas web utilizando HTML</h2>
-    <h3>Desarrollado por: Alan Yumbo</h3>
+    <header>
+        <h1>Desarrollo Web</h1>
+        <p>Creación de páginas y soluciones digitales</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bienvenidos</h2>
+            <p>
+                Bienvenidos a nuestro sitio web de Desarrollo Web.
+                Este proyecto presenta información sobre la creación
+                de páginas web, programación y herramientas digitales.
+                Nuestro objetivo es compartir conocimientos básicos
+                sobre el desarrollo de sitios web.
+            </p>
+        </section>
+
+        <section id="nosotros">
+            <h2>Quiénes Somos</h2>
+
+            <article>
+                <h3>Sobre nuestro proyecto</h3>
+
+                <p>
+                    Desarrollo Web es un proyecto educativo enfocado
+                    en la creación y diseño de páginas web mediante
+                    herramientas y lenguajes de programación.
+                    Nuestro propósito es dar a conocer la importancia
+                    de la tecnología en la actualidad y cómo puede
+                    ayudar a las personas y organizaciones. A través
+                    de este espacio buscamos presentar información
+                    sobre HTML5, diseño web y aplicaciones digitales.
+                    También queremos mostrar cómo una página web
+                    permite compartir información, ofrecer servicios
+                    y mantener una mejor comunicación con los usuarios.
+                    Este proyecto representa una oportunidad para
+                    aprender nuevas habilidades tecnológicas,
+                    desarrollar la creatividad y comprender los
+                    conocimientos básicos necesarios para construir
+                    sitios web funcionales y organizados.
+                </p>
+
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                    alt="Computadora utilizada para desarrollo web">
+            </article>
+        </section>
+
+        <section id="servicios">
+            <h2>Servicios y conocimientos</h2>
+
+            <ul>
+                <li>Creación de páginas web con HTML5.</li>
+                <li>Diseño y organización de sitios web.</li>
+                <li>Desarrollo de estructuras digitales.</li>
+                <li>Uso de herramientas de programación.</li>
+                <li>Publicación de páginas web en GitHub.</li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <p>Correo:
+                <a href="mailto:alanjoel939@gmail.com">
+                    alanjoel939@gmail.com
+                </a>
+            </p>
+
+            <p>Teléfono: 0962247282 </p>
+            <p>Dirección: Tena, Napo, Ecuador</p>
+
+            <h3>Redes sociales</h3>
+
+            <div class="redes">
+                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+            </div>
+        </section>
+
+        <aside>
+            <h2>Información adicional</h2>
+            <p>
+                El desarrollo web permite crear espacios digitales
+                para compartir información, ofrecer servicios y
+                facilitar la comunicación mediante Internet.
+            </p>
+        </aside>
+
+        <section id="video">
+            <h2>Aprende sobre desarrollo web</h2>
+
+            <p>
+                Video educativo sobre los fundamentos de HTML
+                y la creación de páginas web.
+            </p>
+
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/pQN-pnXPaVg"
+                title="Tutorial de HTML"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por: Alan Yumbo</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+        <p>2026 - Todos los derechos reservados</p>
+    </footer>
 
 </body>
 </html>
